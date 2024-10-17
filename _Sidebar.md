@@ -10,21 +10,21 @@
 ## Detectable issues
 
 * [Core, Force-Disabled](coreforcedisabled)
-* [Missing Package Children](missingchildren)
-* [Missing Language Files](missinglanguage)
-* [Third Party, Locked](noncorelocked)
-* [Third Party, Protected](noncoreprotected)
-* [Orphaned](orphaned)
-* [Missing Media Files](missingmedia)
-* [Wrong Package](wrongparent)
+* [Database Errors](schemaoutofdate)
+* [Disabled Update Site](disabledupdatesite)
 * [Leftover](leftover)
-* [Partially Installed](partiallyinstalled)
+* [Missing DB Tables](missingtables)
+* [Missing Language Files](missinglanguage)
+* [Missing Media Files](missingmedia)
+* [Missing Package Children](missingchildren)
 * [No Installation Script](noscript)
 * [No XML Manifest](noxmlmanifest)
-* [Missing DB Tables](missingtables)
-* [Database Errors](schemaoutofdate)
+* [Orphaned](orphaned)
+* [Partially Installed](partiallyinstalled)
+* [Third Party, Locked](noncorelocked)
+* [Third Party, Protected](noncoreprotected)
+* [Wrong Package](wrongparent)
 * [Wrong Update Site](wrongupdatesite)
-* [Disabled Update Site](disabledupdatesite)
 
 ## Good to know
 
@@ -32,3 +32,4 @@
 * [[Protected extensions]]
 * [[Locked extensions]]
 * [[How packages work]]
+* [[Joomla Update and extensions]]
