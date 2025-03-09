@@ -1,28 +1,30 @@
 # Akeeba Onthos
 
-Clean up the muck on your Joomla! site
+Advanced extensions insight and management for Joomla!
 
 [Downloads](https://github.com/akeeba/onthos/releases) • [Documentation](https://github.com/akeeba/onthos/wiki) • [Issues](https://github.com/akeeba/onthos/issues)
 
 ## What's this?
 
-This is an advanced extensions manager for Joomla!. 
+Onthos is an advanced, powerful extensions introspection and management tool for Joomla!. It is designed for power users, site maintainers, and extension developers.
 
-It makes it easy to clean up the mess left behind after years of maintaining the same site out there _in the real world_. 
+You can see all first and third party extensions installed on your Joomla! site, identify and correct issues, uninstall any extension Joomla! fails to uninstall, and even remove leftover extension records for extensions whose files are long gone.
+
+In short, it makes it easy to clean up the mess left behind after years of maintaining the same _real world_ site. 
 
 ## Why not just use Joomla's Extensions Manager
 
-Onthos is NOT meant to fully replace Joomla's Extensions Manager. It is a specialty tool for professionals and power users who need to clean up their sites, or get more detailed information about their installed extensions. 
+Onthos is **NOT** meant to fully replace Joomla's Extensions Manager. It is a specialty tool for professionals and power users who need to clean up their sites, or get more detailed information about their installed extensions. 
 
-Joomla's Extensions Manager is a great, but conservative, tool. Its target audience is the average, not very technical user. It has a lot of protections built into it which prevent users from taking potentially dangerous actions. It also provides a lot more optional protections third party developers can use in their extensions, if they so choose. This is all great, but the messiness of real world sites mean that you eventually end up with half installed extensions, phantom extension records, broken update sites and so on and so forth.
+Joomla's Extensions Manager is a great but, by necessity, conservative tool. Its target audience is the average, not very technical user. It has a lot of protections built into it which prevent users from taking potentially dangerous actions. It also provides a lot more optional protections third party developers can use in their extensions, if they so choose. This is all great, but the messiness of real world sites mean you eventually end up with half installed extensions, phantom extension records, broken update sites and so on and so forth.
 
 Onthos is designed to fix these problems.
 
 It provides very detailed information about your installed extensions such as the extensions included in a package (even if some are not currently installed), the list of files and folders which make up the extension, the extension's tables, and more.
 
-Onthos is not content just listing extensions. It analyses them and figures out potential issues. Each issue is given an explanation, a solution, and in most cases a button so you can apply the solution. Long gone are the days where you had to be a developer to understand what is going on with a zombified extension, or perform database surgery to fix your site. Onthos will handle that for you from its user interface.
+Onthos is not content just listing extensions. It analyses them and figures out potential issues. Each issue is given an explanation, a solution, and in most cases a button which lets you apply a solution to the detected problem. Long gone are the days when you had to be a developer to understand what is going on with a “zombie” extension, or perform database surgery to fix your site. Onthos will handle that for you from its user interface.
 
-If you want to uninstall an extension and Joomla won't let you –or the extension is so old its uninstallation crashes– Onthos is your best friend. It has four levels of uninstallation going from Joomla's “maybe uninstall” to Onthos' Forced Uninstall which _will_ uninstall that extension, _period_.
+Onthos is your best friend if you want to uninstall an extension and Joomla won't let you; for example, when the extension is so old its uninstallation causes PHP errors. It has four levels of uninstallation going from Joomla's “uninstall in favorable conditions” to Onthos' Forced Uninstall which _will_ uninstall that extension, _with extreme prejudice_.
 
 ## With great power comes great responsibility
 
@@ -32,9 +34,9 @@ Kindly note that Onthos is strictly limited to Super Users. This is a check hard
 
 ## Copyright
 
-Onthos - Clean up the muck on your Joomla! site
+Onthos - Advanced extensions insight and management for Joomla!
 
-Copyright (C) 2024  Akeeba Ltd
+Copyright (C) 2024-2025  Akeeba Ltd
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
