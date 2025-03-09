@@ -50,7 +50,7 @@ Then, it will run Joomla's default uninstallation code.
 
 🚨 This is a potentially dangerous method. Only use for ghost database records for extensions which no longer exist, extensions with broken / missing XML manifest files, or as your last resort in any other case.
 
-This uninstallation method completely bypasses Joomla!. It _will_ uninstall the extension. Due to its nature, it might have unintended consequences. Do take a backup before using it, jusy in case.
+This uninstallation method completely bypasses Joomla!. It _will_ uninstall the extension. Due to its nature, it might have unintended consequences. Do take a backup before using it, just in case.
 
 Under the hood it does the following:
 
