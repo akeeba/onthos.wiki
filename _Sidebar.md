@@ -20,7 +20,7 @@
 * [[Missing Package Children]]
 * [[No Installation Script]]
 * [[No XML Manifest]]
-* Orphaned
+* [[Orphaned]]
 * Partially Installed
 * Third Party, Locked
 * Third Party, Protected
