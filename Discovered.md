@@ -1,5 +1,3 @@
-# Discovered
-
 ## Why is it a problem?
 
 The extension's files are present on your site, but this is not enough for an extension to be installed. An extension must go through Joomla's extensions installer to create the necessary database records and update Joomla's internal PHP namespace cache. Without these steps the extension cannot be used.
