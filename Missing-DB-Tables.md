@@ -1,5 +1,3 @@
-# Missing DB Tables
-
 Some of the tables which are supposed to be created by the extension are not present in your database. The extension is very likely broken.
 
 ## Why is it a problem?
