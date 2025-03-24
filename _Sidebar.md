@@ -23,7 +23,7 @@
 * [[Orphaned]]
 * [[Partially Installed]]
 * [[Third Party, Locked]]
-* Third Party, Protected
+* [[Third Party, Protected]]
 * Wrong Package
 * Wrong Update Site
 
