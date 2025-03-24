@@ -21,7 +21,7 @@
 * [[No Installation Script]]
 * [[No XML Manifest]]
 * [[Orphaned]]
-* Partially Installed
+* [[Partially Installed]]
 * Third Party, Locked
 * Third Party, Protected
 * Wrong Package
