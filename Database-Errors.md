@@ -1,5 +1,3 @@
-# Database Errors
-
 ## Why is it a problem?
 
 Joomla reports that there are errors in the database structure of the extension. In most cases, these problems can cause functionality issues with the extension, or even prevent the extension from running at all.
