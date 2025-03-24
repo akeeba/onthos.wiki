@@ -22,7 +22,7 @@
 * [[No XML Manifest]]
 * [[Orphaned]]
 * [[Partially Installed]]
-* Third Party, Locked
+* [[Third Party, Locked]]
 * Third Party, Protected
 * Wrong Package
 * Wrong Update Site
