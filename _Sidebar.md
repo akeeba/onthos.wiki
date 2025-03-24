@@ -24,7 +24,7 @@
 * [[Partially Installed]]
 * [[Third Party, Locked]]
 * [[Third Party, Protected]]
-* Wrong Package
+* [[Wrong Package]]
 * Wrong Update Site
 
 ## Good to know
