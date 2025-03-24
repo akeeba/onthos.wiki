@@ -1,5 +1,3 @@
-# Leftover
-
 This is an extension which appears in the `#__extensions` database table, but its main executable files / directories are no longer present on your site.
 
 Because critical files / directories are missing, Joomla! cannot uninstall this extension, therefore it cannot remove the database record.
