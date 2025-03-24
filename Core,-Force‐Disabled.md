@@ -1,5 +1,3 @@
-# Core, Force-Disabled
-
 This is a core Joomla! extension which is both Disabled and Locked. As a result, you cannot re-enable it from the “Extensions: Manage” page. This always indicates that someone or something has messed up the `#__extensions` table.
 
 ## Why is it a problem?
