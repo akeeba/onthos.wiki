@@ -18,14 +18,14 @@
 * [[Missing Language Files]]
 * [[Missing Media Files]]
 * [[Missing Package Children]]
-* [No Installation Script](No-Installation-Script.md)
-* [No XML Manifest](No-XML-Manifest.md)
-* [Orphaned](Orphaned.md)
-* [Partially Installed](Partially-Installed.md)
-* [Third Party, Locked](Third-Party,-Locked.md)
-* [Third Party, Protected](Third-Party,-Protected.md)
-* [Wrong Package](Wrong-Package.md)
-* [Wrong Update Site](Wrong-Update-Site.md)
+* [[No Installation Script]]
+* [[No XML Manifest]]
+* Orphaned
+* Partially Installed
+* Third Party, Locked
+* Third Party, Protected
+* Wrong Package
+* Wrong Update Site
 
 ## Good to know
 
