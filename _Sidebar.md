@@ -12,6 +12,7 @@
 * [Core, Force-Disabled](coreforcedisabled)
 * [Database Errors](schemaoutofdate)
 * [Disabled Update Site](disabledupdatesite)
+* [Discovered](discovered)
 * [Leftover](leftover)
 * [Missing DB Tables](missingtables)
 * [Missing Language Files](missinglanguage)
