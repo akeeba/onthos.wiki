@@ -9,7 +9,7 @@
 
 ## Detectable issues
 
-* [[Core, Force-Disabled]]
+* [[Core, Force Disabled]]
 * [[Database Errors]]
 * [[Disabled Update Site]]
 * [[Discovered]]
