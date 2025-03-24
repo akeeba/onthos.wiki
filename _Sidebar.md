@@ -9,23 +9,23 @@
 
 ## Detectable issues
 
-* [Core, Force-Disabled](coreforcedisabled)
-* [Database Errors](schemaoutofdate)
-* [Disabled Update Site](disabledupdatesite)
-* [Discovered](discovered)
-* [Leftover](leftover)
-* [Missing DB Tables](missingtables)
-* [Missing Language Files](missinglanguage)
-* [Missing Media Files](missingmedia)
-* [Missing Package Children](missingchildren)
-* [No Installation Script](noscript)
-* [No XML Manifest](noxmlmanifest)
-* [Orphaned](orphaned)
-* [Partially Installed](partiallyinstalled)
-* [Third Party, Locked](noncorelocked)
-* [Third Party, Protected](noncoreprotected)
-* [Wrong Package](wrongparent)
-* [Wrong Update Site](wrongupdatesite)
+* [[Core, Force-Disabled]]
+* [[Database Errors]]
+* [[Disabled Update Site]]
+* [[Discovered]]
+* [[Leftover]]
+* [[Missing DB Tables]]
+* [[Missing Language Files]]
+* [[Missing Media Files]]
+* [[Missing Package Children]]
+* [No Installation Script](No-Installation-Script.md)
+* [No XML Manifest](No-XML-Manifest.md)
+* [Orphaned](Orphaned.md)
+* [Partially Installed](Partially-Installed.md)
+* [Third Party, Locked](Third-Party,-Locked.md)
+* [Third Party, Protected](Third-Party,-Protected.md)
+* [Wrong Package](Wrong-Package.md)
+* [Wrong Update Site](Wrong-Update-Site.md)
 
 ## Good to know
 
