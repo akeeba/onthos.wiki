@@ -1,5 +1,3 @@
-# Disabled Update Site
-
 There are update sites for this extension, but they are disabled. You are not receiving updates for this extension. This can also cause this extension to appear as “incompatible” [when updating Joomla!](Joomla-Update-and-extensions).
 
 ## Why is it a problem?
