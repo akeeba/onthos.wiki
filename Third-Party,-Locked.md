@@ -1,4 +1,4 @@
-This third-party developer extension is locked, meaning it cannot be uninstalled. This is highly unusual, and most likely a mistake.
+This third-party developer extension is locked, preventing it from being disabled or enabled. This is usually reserved for core extensions which must always be enabled, e.g. the user manager (`com_users`).
 
 ## Why is it a problem?
 
