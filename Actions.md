@@ -34,6 +34,16 @@ Sets an extension to [Locked](Locked-extensions.md).
 
 Sets an extension to [Unlocked](Locked-extensions.md).
 
+### Rebuild menus
+
+Only valid for components.
+
+Rebuilds the component's administrator menu items.
+
+This is useful if, for any reason, the installation or update of the component failed to install or update the administrator menu items for the component. We've seen that happening randomly in a minority of updates.
+
+It is also invaluable for developers. Typically, developers would have to create an installable package and install it on a dev or test site to confirm that the admin menu structure they had set up in the XML manifest is valid, and works as expected. This was simple enough when admin menus were just links to specific component views. With new features in Joomla! 4 and later such as dashboards and submenu icons this is no longer straightforward, wasting a lot of time and effort in the package-then-install part of testing. With Onthos you only have to deploy your XML manifest into the component's admin folder, then use the Rebuild Menus feature on the component. We have found that this increases productivity for this use case quite a bit.
+
 ## Danger Zone
 
 This drop-down shows you the different [uninstallation options](Uninstallation-Options.md) available.
